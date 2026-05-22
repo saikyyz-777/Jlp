@@ -1,1 +1,170 @@
-LS0gTXVsdGlwbGVDaG9pY2VzIEh1YiB2My41Ci0tIE11ZGFuw6dhczogQWJhIFdBUiByZW1vdmlkYSB8IEJ1c2NhIGRlIG1vYiBFWEFUQSBuYSBhYmEgUXVlc3QKLS0gVGVsYSBkZSBjYXJyZWdhbWVudG8gYW5pbWFkYSB8IE5QQyBmaW5kZXIgcG9yIG5vbWUgZGEgZW50aWRhZGUKLS0gRGlzdMOibmNpYSBkZSBtb2IgbmEgYWJhIFF1ZXN0Cgpsb2NhbCBQbGF5ZXJzICAgICAgICAgICA9IGdhbWU6R2V0U2VydmljZSgiUGxheWVycyIpCmxvY2FsIFJlcGxpY2F0ZWRTdG9yYWdlID0gZ2FtZTpHZXRTZXJ2aWNlKCJSZXBsaWNhdGVkU3RvcmFnZSIpCmxvY2FsIFJ1blNlcnZpY2UgICAgICAgID0gZ2FtZTpHZXRTZXJ2aWNlKCJSdW5TZXJ2aWNlIikKbG9jYWwgVHdlZW5TZXJ2aWNlICAgICAgPSBnYW1lOkdldFNlcnZpY2UoIlR3ZWVuU2VydmljZSipCmxvY2FsIFVzZXJJbnB1dFNlcnZpY2UgID0gZ2FtZTpHZXRTZXJ2aWNlKCJVc2VySW5wdXRTZXJ2aWNlIikKCmxvY2FsIHBsYXllciAgICAgICAgICAgID0gUGxheWVycy5Mb2NhbFBsYXllcgpsb2NhbCBwbGF5ZXJHdWkgICAgICAgICA9IHBsYXllcjpXYWl0Rm9yQ2hpbGQoIlBsYXllckd1aSIpCmxvY2FsIGNoYXJhY3RlciA9IHBsYXllci5DaGFyYWN0ZXIgb3IgcGxheWVyLkNoYXJhY3RlckFkZGVkOldhaXQoKQpsb2NhbCBodW1hbm9pZFJvb3RQYXJ0ID0gY2hhcmFjdGVyOldhaXRGb3JDaGlsZCgiSHVtYW5vaWRSb290UGFydCIpCmxvY2FsIGh1bWFub2lkID0gY2hhcmFjdGVyOldhaXRGb3JDaGlsZCgiSHVtYW5vaWQiKQoKcGxheWVyLkNoYXJhY3RlckFkZGVkOkNvbm5lY3QoZnVuY3Rpb24obmV3Q2hhcikKICAgIGNoYXJhY3RlciA9IG5ld0NoYXIKICAgIGh1bWFub2lkUm9vdFBhcnQgPSBuZXdDaGFyOldhaXRGb3JDaGlsZCgiSHVtYW5vaWRSb290UGFydCIpCiAgICBodW1hbm9pZCA9IG5ld0NoYXI6V2FpdEZvckNoaWxkKCJIdW1hbm9pZCIpCmVuZCkKCmxvY2FsIHJlbW90ZSA9IFJlcGxpY2F0ZWRTdG9yYWdlOldhaXRGb3JDaGlsZCgiUmVtb3RlRXZlbnQiLCA1KQoKLS0gU1RBVEUKbG9jYWwgYXV0b1JhaWQgICAgICAgICAgPSBmYWxzZQpsb2NhbCB6b25lVGltZSAgICAgICAgICA9IDAuMDAxCmxvY2FsIG1vYk5hbWVzICAgICAgICAgID0ge30KbG9jYWwgbW9iRmxleGlibGUgICAgICAgPSB7fQpsb2NhbCBtb2JEaXN0YW5jZSAgICAgICA9IDUKbG9jYWwgcXVlc3RNb2JEaXN0YW5jZSAgPSA1CmxvY2FsIG15UGxvdE51bWJlciAgICAgID0gbmlsCmxvY2FsIHRwd2Fsa1NwZWVkICAgICAgID0gODAKbG9jYWwganBvd2VyICAgICAgICAgICAgPSAxMTAKbG9jYWwgaW5mSnVtcEVuYWJsZWQgICAgPSB0cnVlCmxvY2FsIGFudGlBZmtFbmFibGVkICAgID0gZmFsc2UKbG9jYWwgc2tpbGxzRW5hYmxlZCAgICAgPSBmYWxzZQpsb2NhbCBsdWNrV2hlZWxFbmFibGVkICA9IGZhbHNlCmxvY2FsIHN0YXRzICAgICAgICAgICAgID0ge3Nlc3Npb25LaWxscz0wLHRvdGFsS2lsbHM9MCxpc1J1bm5pbmc9ZmFsc2UsY3VycmVudE1vYj0iTmVuaHVtIn0KbG9jYWwgc2VsZWN0ZWRRdWVzdE5hbWUgPSBuaWwKbG9jYWwgcXVlc3RGYXJtQWN0aXZlICAgPSBmYWxzZQpsb2NhbCBxdWVzdEtpbGxzICAgICAgICA9IDAKbG9jYWwgbW9iSW5wdXRzICAgICAgICAgPSB7fQpsb2NhbCBtb2JGbGV4QnRucyAgICAgICA9IHt9CmxvY2FsIHRwd2Fsa0lucHV0LCBqdW1wUG93ZXJJbnB1dCwgaW5mSnVtcFRvZ2dsZQotLSBDcm9zcy10YWIgVUkgcmVmcwpsb2NhbCBkaXN0VmFsTGJsLCBraWxsQ291bnRMYmwsIHN0YXR1c0ljb25MYmwsIHN0YXR1c01haW5MYmwsIHN0YXR1c1N1YkxibApsb2NhbCBqU3RhdHVzSWNvbiwgcVN0YXR1c01haW4sIHFTdGF0dXNTdWIsIHFLaWxsTGJsCmxvY2FsIHF1ZXN0RmFybUFjdGl2ZV9nbG93ID0gZmFsc2UKbG9jYWwgcXVlc3REaXN0VmFsTGJsICAgICAgPSBuaWwKCmZvciBpPTEsMjAgZG8gbW9iRmxleGlibGVbaV09dHJ1ZSBlbmQKCmxvY2FsIHByb2ZpbGVzRmlsZU5hbWUgPSAiUmFpZEh1YlByb2ZpbGVzLmpzb24iCmxvY2FsIHNhdmVGaWxlTmFtZSAgICAgPSAiUmFpZEh1YkNvbmZpZy5qc29uIgoKLS0gQ09MT1JTCmxvY2FsIEMgPSB7CiAgICBiZ19kZWVwPUNvbG9yMy5mcm9tUkdCKDEwLDEwLDE4KSwgYmdfZGFyaz1Db2xvcjMuZnJvbVJHQigxNiwxNiwyOCksCiAgICBiZ19jYXJkPUNvbG9yMy5mcm9tUkdCKDI4LDI4LDQ2KSwgYmdfaW5wdXQ9Q29sb3IzLmZyb21SR0IoMTgsMTgsMzIpLAogICAgYWNjZW50X2JsdWU9Q29sb3IzLmZyb21SR0IoODAsMTYwLDI1NSksIGFjY2VudF9jeWFuPUNvbG9yMy5mcm9tUkdCKDYwLDIyMCwyMTApLAogICAgYWNjZW50X3B1cnBsZT1Db2xvcjMuZnJvbVJHQigxNjAsODAsMjU1KSwgYWNjZW50X2dvbGQ9Q29sb3IzLmZyb21SR0IoMjU1LDIwMCw2MCksCiAgICBhY2NlbnRfZ3JlZW49Q29sb3IzLmZyb21SR0IoNjAsMjIwLDEyMCksIGFjY2VudF9yZWQ9Q29sb3IzLmZyb21SR0IoMjU1LDcwLDkwKSwKICAgIGFjY2VudF9vcmFuZ2U9Q29sb3IzLmZyb21SR0IoMjU1LDE0MCw1MCksIHRleHRfd2hpdGU9Q29sb3IzLmZyb21SR0IoMjU1LDI1NSwyNTUpLAogICAgdGV4dF9kaW09Q29sb3IzLmZyb21SR0IoMTYwLDE2MCwxOTApLCB0ZXh0X211dGVkPUNvbG9yMy5mcm9tUkdCKDkwLDkwLDEyMCksCiAgICBib3JdZXJfZ2xvdz1Db2xvcjMuZnJvbVJHQig2MCwxMDAsMjAwKSwgYm9yZGVyX2RpbT1Db2xvcjMuZnJvbVJHQig0MCw0MCw2NSksCiAgICBvbl9jb2xvcj1Db2xvcjMuZnJvbVJHQig0MCwyMDAsMTEwKSwgb2ZmX2NvbG9yPUNvbG9yMy5mcm9tUkdCKDIwMCw1MCw3MCksCn0KCmxvY2FsIGZ1bmN0aW9uIHR3KG8scCx0LHMsZCkgVHdlZW5TZXJ2aWNlOkNyZWF0ZShvLFR3ZWVuSW5mby5uZXcodCBvciAuMyxzIG9yIEVudW0uRWFzaW5nU3R5bGUuUXVhZCxkIG9yIEVudW0uRWFzaW5nRGlyZWN0aW9uLk91dCkscCk6UGxheSgpIGVuZApsb2NhbCBmdW5jdGlvbiB0d0JhY2sobyxwLHQpICAgdHcobyxwLHQsRW51bS5FYXNpbmdTdHlsZS5CYWNrLEVudW0uRWFzaW5nRGlyZWN0aW9uLk91dCkgZW5kCmxvY2FsIGZ1bmN0aW9uIHR3Qm91bmNlKG8scCx0KSB0dyhvLHAsdCxFbnVtLkVhc2luZ1N0eWxlLkJvdW5jZSxFbnVtLkVhc2luZ0RpcmVjdGlvbi5PdXQpIGVuZApsb2NhbCBmdW5jdGlvbiB0d1NpbmUobyxwLHQpICAgdHcobyxwLHQsRW51bS5FYXNpbmdTdHlsZS5TaW5lLEVudW0uRWFzaW5nRGlyZWN0aW9uLkluT3V0KSBlbmQKCmxvY2FsIGZ1bmN0aW9uIGFkZFN0cm9rZShwLGNvbG9yLHRoaWNrLHRyYW5zKQogICAgbG9jYWwgcz1JbnN0YW5jZS5uZXcoIlVJU3Ryb2tlIixwKQogICAgcy5Db2xvcj1jb2xvciBvciBDLmJvcmRlcl9kaW07IHMuVGhpY2tuZXNzPXRoaWNrIG9yIDE7IHMuVHJhbnNwYXJlbmN5PXRyYW5zIG9yIDAKICAgIHJldHVybiBzCmVuZAoKbG9jYWwgZnVuY3Rpb24gYWRkUmlwcGxlKGJ0bikKICAgIGJ0bi5Nb3VzZUJ1dHRvbjFDbGljazpDb25uZWN0KGZ1bmN0aW9uKCkKICAgICAgICBsb2NhbCByPUluc3RhbmNlLm5ldygiRnJhbWUiLGJ0bikKICAgICAgICByLkFuY2hvclBvaW50PVZlY3RvcjIubmV3KC41LC41KTsgci5TaXplPVVEaW0yLm5ldygwLDAsMCwwKTsgci5Qb3NpdGlvbj1VRGltMi5uZXcoLjUsMCwuNSwwKQogICAgICAgIHIuQmFja2dyb3VuZENvbG9yMz1Db2xvcjMuZnJvbVJHQigyNTUsMjU1LDI1NSk7IHIuQmFja2dyb3VuZFRyYW5zcGFyZW5jeT0wLjc7IHIuQm9yZGVyU2l6ZVBpeGVsPTA7IHIuWkluZGV4PWJ0bi5aSW5kZXgrNQogICAgiCAgIEluc3RhbmNlLm5ldygiVUlDb3JuZXIiLHIpLkNvcm5lclJhZGl1cz1VRGltLm5ldygxLDApCiAgICAgiCAgbG9jYWwgc3o9bWF0aC5tYXgoYnRuLkFic29sdXRlU2l6ZS5YLGJ0bi5BYnNvbHV0ZVNpemUuWSkqMi41CiAgICAgICAgdHcocix7U2l6ZT1VRGltMi5uZXcoMCxzeiwwLHN6KSxCYWNrZ3JvdW5kVHJhbnNwYXJlbmN5PTF9LC41KQogICAgICAgIHRhc2suZGVsYXkoLjUsZnVuY3Rpb24oKSBpZiByIGFuZCByLlBhcmVudCB0aGVuIHI6RGVzdHJveSgpIGVuZCBlbmQpCiAgICBlbmQpCmVuZAoKbG9jYWwgZnVuY3Rpb24oZml4Q2FtZXJhKCkKICAgIHdvcmtzcGFjZS5DdXJyZW50Q2FtZXJhLkNhbWVyYVN1YmplY3Q9aHVtYW5vaWQKICAgIHdvcmtzcGFjZS5DdXJyZW50Q2FtZXJhLkNhbWVyYVR5cGU9RW51bS5DYW1lcmFUeXBlLkN1c3RvbQplbmQKCmxvY2FsIGZ1bmN0aW9uIG1ha2VDYXJkKHBhcmVudCxoZWlnaHQsb3JkZXIpCiAgICBsb2NhbCBjPUluc3RhbmNlLm5ldygiRnJhbWUiLHBhcmVudCkKICAgIGMuU2l6ZT1VRGltMi5uZXcoMSwtNiwwLGhlaWdodCk7IGMuQmFja2dyb3VuZENvbG9yMz1DLmJnX2NhcmQ7IGMuQm9yZGVyU2l6ZVBpeGVsPTA7IGMuTGF5b3V0T3JkZXI9b3JkZXIKICAgIEluc3RhbmNlLm5ldygiVUlDb3JuZXIiLGMpLkNvcm5lclJhZGl1cz1VRGltLm5ldygwLDEzKQogICAgbG9jYWwgcz1hZGRTdHJva2UoYyxDLmJvcmRlcl9kaW0sMSwuNSkKICAgIGMuTW91c2VFbnRlcjpDb25uZWN0KGZ1bmN0aW9uKCkgdHcocyx7VHJhbnNwYXJlbmN5PTB9LC4xNSkgZW5kKQogICAgYy5Nb3VzZUxlYXZlOkNvbm5lY3QoZnVuY3Rpb24oKSB0dyhzLHtUcmFuc3BhcmVuY3k9LjV9LC4xNSkgZW5kKQogICAgcmV0dXJuIGMKZW5kCgpsb2NhbCBmdW5jdGlvbiBtYWtlU2Nyb2xsRnJhbWUocGFyZW50KQogICAgbG9jYWwgc2Y9SW5zdGFuY2UubmV3KCJTY3JvbGxpbmdGcmFtZSIscGFyZW50KQogICAgc2YuU2l6ZT1VRGltMi5uZXcoMSwwLDEsLTQ4KTsgc2YuUG9zaXRpb249VURpbTIubmV3KDAsMCwwLDQ1KQogICAgc2YuQmFja2dyb3VuZFRyYW5zcGFyZW5jeT0xOyBzZi5TY3JvbGxCYXJUaGlja25lc3M9NTsgc2YuU2Nyb2xsQmFySW1hZ2VDb2xvcjM9Qy5hY2NlbnRfYmx1ZQogICAgc2YuQm9yZGVyU2l6ZVBpeGVsPTA7IHNmLkNhbnZhc1NpemU9VURpbTIubmV3KDAsMCwwLDApOyBzZi5BdXRvbWF0aWNDYW52YXNTaXplPUVudW0uQXV0b21hdGljU2l6ZS5ZCiAgICBzZi5TY3JvbGxpbmdEaXJlY3Rpb249RW51bS5TY3JvbGxpbmdEaXJlY3Rpb24uWTsgc2YuQ2xpcHNEZXNjZW5kYW50cz10cnVlOyBzZi5WaXNpYmxlPWZhbHNlCiAgICBsb2NhbCBsPUluc3RhbmNlLm5ldygiVUlMaXN0TGF5b3V0IixzZik7IGwuUGFkZGluZz1VRGltLm5ldygwLDgpOyBsLlNvcnRPcmRlcj1FbnVtLlNvcnRPcmRlci5MYXlvdXRPcmRlcgogICAgbG9jYWwgcD1JbnN0YW5jZS5uZXcoIlVJUGFkZGluZyIsc2YpOyBwLlBhZGRpbmdUb3A9VURpbS5uZXcoMCw0KTsgcC5QYWRkaW5nQm90dG9tPVVEaW0ubmV3KDAsMTApOyBwLlBhZGRpbmdMZWZ0PVVEaW0ubmV3KDAsMik7IHAuUGFkZGluZ1JpZ2h0PVVEaW0ubmV3KDAsMikKICAgIHJldHVybiBzZgplbmQKCmxvY2FsIGZ1bmN0aW9uIG1ha2VTZWN0aW9uSGVhZGVyKHBhcmVudCx0ZXh0LGNvbG9yLHkpCiAgICBsb2NhbCBsPUluc3RhbmNlLm5ldygiVGV4dExhYmVsIixwYXJlbnQpCiAgICBsLlNpemU9VURpbTIubmV3KDEsLTIwLDAsMjYpOyBsLlBvc2l0aW9uPVVEaW0yLm5ldygwLDEyLDAseSBvciA2KTsgbC5CYWNrZ3JvdW5kVHJhbnNwYXJlbmN5PTEKICAgIGwuVGV4dD10ZXh0OyBsLlRleHRDb2xvcjM9Y29sb3Igb3IgQy5hY2NlbnRfYmx1ZTsgbC5Gb250PUVudW0uRm9udC5Hb3RoYW1Cb2xkOyBsLlRlXHRTaXplPTE0OyBsLlRleHRYQWxpZ25tZW50PUVudW0uVGV4dFhBbGlnbm1lbnQuTGVmdAogICAgcmV0dXJuIGwKZW5kCgotLSBQUk9GSUxFUwpsb2NhbCBQcm9maWxlU3lzdGVtPXtwcm9maWxlcz17fSxjdXJyZW50UHJvZmlsZT0iRGVmYXVsdCJ9CmZ1bmN0aW9uIFByb2ZpbGVTeXN0ZW06c2F2ZSgpCiAgICBpZiBub3Qgd3JpdGVmaWxlIHRoZW4gcmV0dXJuIGVuZAogICAgcGNhbGwoZnVuY3Rpb24oKSB3cml0ZWZpbGUocHJvZmlsZXNGaWxlTmFtZSxnYW1lOkdldFNlcnZpY2UoIkh0dHBTZXJ2aWNlIik6SlNPTkVuY29kZShzZWxmLnByb2ZpbGVzKSkgZW5kKQplbmQKZnVuY3Rpb24gUHJvZmlsZVN5c3RlbTpsb2FkKCkKICAgIGlmIG5vdChpc2ZpbGUgYW5kIHJlYWRmaWxlKSB0aGVuIHJldHVybiBlbmQKICAgIGlmIGlzZmlsZShwcm9maWxlc0ZpbGVOYW1lKSB0aGVuCiAgICAgICAgbG9jYWwgb2sscmVzPXBjYWxsKGZ1bmN0aW9uKCkgcmV0dXJuIGdhbWU6R2V0U2VydmljZSgiSHR0cFNlcnZpY2UiKTpKU09ORGVjb2RlKHJlYWRmaWxlKHByb2ZpbGVzRmlsZU5hbWUpKSBlbmQpCiAgICAgICAgaWYgb2sgYW5kIHJlcyB0aGVuIHNlbGYucHJvZmlsZXM9cmVzIGVuZAogICAgZW5kCmVuZApmdW5jdGlvbiBQcm9maWxlU3lzdGVtOmNyZWF0ZVByb2ZpbGUobmFtZSkKICAgIGlmIHNlbGYucHJvZmlsZXNbbmFtZV0gdGhlbiByZXR1cm4gZmFsc2UgZW5kCiAgICBsb2NhbCBkZj17fTsgZm9yIGk9MSwyMCBkbyBkZltpXT10cnVlIGVuZAogICAgc2VsZi5wcm9maWxlc1tuYW1lXT17bW9iTmFtZXM9e30sbW9iRmxleGlibGU9ZGYsbW9iRGlzdGEuY2U9NSx0cHdhbGtTcGVlZD04MCxqcG93ZXI9MTEwLGluZkp1bXBFbmFibGVkPXRydWV9CiAgICBzZWxmOnNhdmUoKTsgcmV0dXJuIHRydWUKZW5kCmZ1bmN0aW9uIFByb2ZpbGVTeXN0ZW06c2F2ZUN1cnJlbnRQcm9maWxlKCkKICAgIHNlbGYucHJvZmlsZXNbc2VsZi5jdXJyZW50UHJvZmlsZV09e21vYk5hbWVzPW1vYk5hbWVzLG1vYkZsZXhpYmxlPW1vYkZsZXhpYmxlLG1vYkRpc3RhbmNlPW1vYkRpc3RhbmNlLHRwd2Fsa1NwZWVkPXRwd2Fsa1NwZWVkLGpwb3dlcj1qcG93ZXIsaW5mSnVtcEVuYWJsZWQ9aW5mSnVtcEVuYWJsZWR9CiAgICBzZWxmOnNhdmUoKQplbmQKZnVuY3Rpb24gUHJvZmlsZVN5c3RlbTpsb2FkUHJvZmlsZShuYW1lKQogICAgaWYgbm90IHNlbGYucHJvZmlsZXNbbmFtZV0gdGhlbiByZXR1cm4gZmFsc2UgZW5kCiAgICBsb2NhbCBwPXNlbGYucHJvZmlsZXNbbmFtZV0KICAgIG1vYk5hbWVzPXAubW9iTmFtZXMgb3Ige307IG1vYkZsZXhpYmxlPXAubW9iRmxleGlibGUgb3Ige30KICAgIGZvciBpPTEsMjAgZG8gaWYgbW9iRmxleGlibGVbaV09PW5pbCB0aGVuIG1vYkZsZXhpYmxlW2ldPXRydWUgZW5kIGVuZAogICAgbW9iRGlzdGFuY2U9cC5tb2JEaXN0YW5jZSBvciA1OyB0cHdhbGtTcGVlZD1wLnRwd2Fsa1NwZWVkIG9yIDgwCiAgICBqcG93ZXI9cC5qcG93ZXIgb3IgMTEwOyBpbmZKdW1wRW5hYmxlZD1wLmluZkp1bXBFbmFibGVkfj1uaWwgYW5kIHAuaW5mSnVtcEVuYWJsZWQgb3IgdHJ1ZQogICAgc2VsZi5jdXJyZW50UHJvZmlsZT1uYW1lOyByZXR1cm4gdHJ1ZQplbmQKZnVuY3Rpb24gUHJvZmlsZVN5c3RlbTpkZWxldGVQcm9maWxlKG5hbWUpCiAgICBpZiBuYW1lPT0iRGVmYXVsdCIgb3Igbm90IHNlbGYucHJvZmlsZXNbbmFtZV0gdGhlbiByZXR1cm4gZmFsc2UgZW5kCiAgICBzZWxmLnByb2ZpbGVzW25hbWVdPW5pbAogICAgaWYgc2VsZi5jdXJyZW50UHJvZmlsZT09bmFtZSB0aGVuIHNlbGYuY3VycmVudFByb2ZpbGU9IkRlZmF1bHQiOyBzZWxmOmxvYWRQcm9maWxlKCJEZWZhdWx0IikgZW5kCiAgICBzZWxmOnNhdmUoKTsgcmV0dXJuIHRydWUKZW5kCmZ1bmN0aW9uIFByb2ZpbGVTeXN0ZW06Z2V0TmFtZXMoKQogICAgbG9jYWwgbj17fTsgZm9yIGsgaW4gcGFpcnMoc2VsZi5wcm9maWxlcykgZG8gdGFibGUuaW5zZXJ0KG4saykgZW5kOyB0YWJsZS5zb3J0KG4pOyByZXR1cm4gbgplbmQKUHJvZmlsZVN5c3RlbTpsb2FkKCkKaWYgbm90IFByb2ZpbGVTeXN0ZW0ucHJvZmlsZXNbIkRlZmF1bHQiXSB0aGVuIFByb2ZpbGVTeXN0ZW06Y3JlYXRlUHJvZmlsZSgiRGVmYXVsdCIpIGVuZAokbG9jYWwgZnVuY3Rpb24gc2F2ZUNvbmZpZygpCiAgICBQcm9maWxlU3lzdGVtOnNhdmVDdXJyZW50UHJvZmlsZSgpCiAgICBpZiB3cml0ZWZpbGUoIpJVcyJkYWJpbGRibiIsbHNUaXRsZUkuUGFkZGluZy5qc25zKCJUYW5lZGJpbGRjYW5zIG9yIE5ldwpsb2NhbCBsc1Zlcj1JbnN0YW5jZS5uZXcoIlRleHRMYWJlbCIsbG9hZFNjcmVlbikKbHNWZXIuU2l6ZT1VRGltMi5uZXcoMSwzMDAsMCwyMik7IGxzVmVyLkFuY2hvclBvaW50PVZlY3RvcjIubmV3KC41LC41KQpsc1Zlci5Qb3NpdGlvbj1VRGltMi5uZXcoLjUsMCwuNSw0Nik7IGxzVmVyLkJhY2tncm91bmRUcmFuc3BhcmVuY3k9MQpsc1Zlci5UZXh0=
+-- MultipleChoices Hub v3.5
+-- Mudanças: Aba WAR removida | Busca de mob EXATA na aba Quest
+-- Tela de carregamento animada | NPC finder por nome da entidade
+-- Distância de mob na aba Quest
+
+local Players           = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService        = game:GetService("RunService")
+local TweenService      = game:GetService("TweenService")
+local UserInputService  = game:GetService("UserInputService")
+
+local player            = Players.LocalPlayer
+local playerGui         = player:WaitForChild("PlayerGui")
+local character: Model = player.Character or player.CharacterAdded:Wait()
+local humanoidRootPart: BasePart = character:WaitForChild("HumanoidRootPart")
+local humanoid: Humanoid = character:WaitForChild("Humanoid")
+
+-- [RE-REFERENCE SYSTEM]
+player.CharacterAdded:Connect(function(newChar: Model)
+    character = newChar
+    humanoidRootPart = newChar:WaitForChild("HumanoidRootPart") :: BasePart
+    humanoid = newChar:WaitForChild("Humanoid") :: Humanoid
+end)
+
+local remote = ReplicatedStorage:WaitForChild("RemoteEvent", 5)
+
+-- STATE
+local autoRaid          = false
+local zoneTime          = 0.001
+local mobNames          = {}
+local mobFlexible       = {}
+local mobDistance       = 5
+local questMobDistance  = 5
+local myPlotNumber      = nil
+local tpwalkSpeed       = 80
+local jpower            = 110
+local infJumpEnabled    = true
+local antiAfkEnabled    = false
+local skillsEnabled     = false
+local luckWheelEnabled  = false
+local stats             = {sessionKills=0,totalKills=0,isRunning=false,currentMob="Nenhum"}
+local selectedQuestName = nil
+local questFarmActive   = false
+local questKills        = 0
+local mobInputs         = {}
+local mobFlexBtns       = {}
+local tpwalkInput, jumpPowerInput, infJumpToggle
+-- Cross-tab UI refs
+local distValLbl, killCountLbl, statusIconLbl, statusMainLbl, statusSubLbl
+local jStatusIcon, qStatusMain, qStatusSub, qKillLbl
+local questFarmActive_glow = false
+local questDistValLbl      = nil
+
+for i=1,20 do mobFlexible[i]=true end
+
+local profilesFileName = "RaidHubProfiles.json"
+local saveFileName     = "RaidHubConfig.json"
+
+-- COLORS
+local C = {
+    bg_deep=Color3.fromRGB(10,10,18), bg_dark=Color3.fromRGB(16,16,28),
+    bg_card=Color3.fromRGB(28,28,46), bg_input=Color3.fromRGB(18,18,32),
+    accent_blue=Color3.fromRGB(80,160,255), accent_cyan=Color3.fromRGB(60,220,210),
+    accent_purple=Color3.fromRGB(160,80,255), accent_gold=Color3.fromRGB(255,200,60),
+    accent_green=Color3.fromRGB(60,220,120), accent_red=Color3.fromRGB(255,70,90),
+    accent_orange=Color3.fromRGB(255,140,50), text_white=Color3.fromRGB(255,255,255),
+    text_dim=Color3.fromRGB(160,160,190), text_muted=Color3.fromRGB(90,90,120),
+    border_glow=Color3.fromRGB(60,100,200), border_dim=Color3.fromRGB(40,40,65),
+    on_color=Color3.fromRGB(40,200,110), off_color=Color3.fromRGB(200,50,70),
+}
+
+local function tw(o,p,t,s,d) TweenService:Create(o,TweenInfo.new(t or .3,s or Enum.EasingStyle.Quad,d or Enum.EasingDirection.Out),p):Play() end
+local function twBack(o,p,t)   tw(o,p,t,Enum.EasingStyle.Back,Enum.EasingDirection.Out) end
+local function twBounce(o,p,t) tw(o,p,t,Enum.EasingStyle.Bounce,Enum.EasingDirection.Out) end
+local function twSine(o,p,t)   tw(o,p,t,Enum.EasingStyle.Sine,Enum.EasingDirection.InOut) end
+
+local function addStroke(p,color,thick,trans)
+    local s=Instance.new("UIStroke",p)
+    s.Color=color or C.border_dim; s.Thickness=thick or 1; s.Transparency=trans or 0
+    return s
+end
+
+local function addRipple(btn)
+    btn.MouseButton1Click:Connect(function()
+        local r=Instance.new("Frame",btn)
+        r.AnchorPoint=Vector2.new(.5,.5); r.Size=UDim2.new(0,0,0,0); r.Position=UDim2.new(.5,0,.5,0)
+        r.BackgroundColor3=Color3.fromRGB(255,255,255); r.BackgroundTransparency=0.7; r.BorderSizePixel=0; r.ZIndex=btn.ZIndex+5
+        Instance.new("UICorner",r).CornerRadius=UDim.new(1,0)
+        local sz=math.max(btn.AbsoluteSize.X,btn.AbsoluteSize.Y)*2.5
+        tw(r,{Size=UDim2.new(0,sz,0,sz),BackgroundTransparency=1},.5)
+        task.delay(.5,function() if r and r.Parent then r:Destroy() end end)
+    end)
+end
+
+local function fixCamera()
+    workspace.CurrentCamera.CameraSubject=humanoid
+    workspace.CurrentCamera.CameraType=Enum.CameraType.Custom
+end
+
+local function makeCard(parent,height,order)
+    local c=Instance.new("Frame",parent)
+    c.Size=UDim2.new(1,-6,0,height); c.BackgroundColor3=C.bg_card; c.BorderSizePixel=0; c.LayoutOrder=order
+    Instance.new("UICorner",c).CornerRadius=UDim.new(0,13)
+    local s=addStroke(c,C.border_dim,1,.5)
+    c.MouseEnter:Connect(function() tw(s,{Transparency=0},.15) end)
+    c.MouseLeave:Connect(function() tw(s,{Transparency=.5},.15) end)
+    return c
+end
+
+local function makeScrollFrame(parent)
+    local sf=Instance.new("ScrollingFrame",parent)
+    sf.Size=UDim2.new(1,0,1,-48); sf.Position=UDim2.new(0,0,0,45)
+    sf.BackgroundTransparency=1; sf.ScrollBarThickness=5; sf.ScrollBarImageColor3=C.accent_blue
+    sf.BorderSizePixel=0; sf.CanvasSize=UDim2.new(0,0,0,0); sf.AutomaticCanvasSize=Enum.AutomaticSize.Y
+    sf.ScrollingDirection=Enum.ScrollingDirection.Y; sf.ClipsDescendants=true; sf.Visible=false
+    local l=Instance.new("UIListLayout",sf); l.Padding=UDim.new(0,8); l.SortOrder=Enum.SortOrder.LayoutOrder
+    local p=Instance.new("UIPadding",sf); p.PaddingTop=UDim.new(0,4); p.PaddingBottom=UDim.new(0,10); p.PaddingLeft=UDim.new(0,2); p.PaddingRight=UDim.new(0,2)
+    return sf
+end
+
+local function makeSectionHeader(parent,text,color,y)
+    local l=Instance.new("TextLabel",parent)
+    l.Size=UDim2.new(1,-20,0,26); l.Position=UDim2.new(0,12,0,y or 6); l.BackgroundTransparency=1
+    l.Text=text; l.TextXAlignment=Enum.TextXAlignment.Left; l.Font=Enum.Font.GothamBold; l.TextSize=14; l.TextColor3=color or C.accent_blue
+    return l
+end
+
+-- [STABILITY FIX] Attack loop implementation in Luau
+local _activeConn: RBXScriptConnection? = nil
+
+local function stopAttack()
+    if _activeConn then _activeConn:Disconnect() end
+    _activeConn = nil
+end
+
+local function attackMob(mobName: string, isFlexible: boolean?, customDist: any, checkActive: any)
+    local mob = if isFlexible ~= nil then findMob(mobName, isFlexible) else findMobExact(mobName)
+    if not mob then return false end
+    
+    local part = mob.PrimaryPart or mob:FindFirstChildWhichIsA("BasePart")
+    if not part then return false end
+    
+    stopAttack()
+    
+    _activeConn = RunService.Heartbeat:Connect(function()
+        if not character or not humanoidRootPart or not humanoidRootPart.Parent then return end
+        if checkActive and not checkActive() then stopAttack(); return end
+        if not mob or not mob.Parent then stopAttack(); return end
+
+        local p = mob.PrimaryPart or mob:FindFirstChildWhichIsA("BasePart")
+        if not p then return end
+
+        local dist = if type(customDist) == "function" then customDist() else mobDistance
+        
+        -- Teleport continuously to mob location
+        humanoidRootPart.CFrame = p.CFrame * CFrame.new(0, 4, -dist)
+        
+        -- Remote Trigger
+        if remote then
+            pcall(function() remote:FireServer("Attack", mob) end)
+        end
+    end)
+
+    local timeout = tick() + 30
+    repeat task.wait(0.2) until not mob or not mob.Parent or tick() > timeout
+    stopAttack()
+    return true
+end
+
+print("✅ MCHub v3.5 – Luau Stable Carregado!")
